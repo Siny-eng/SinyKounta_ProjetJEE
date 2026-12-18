@@ -7,7 +7,17 @@
     <class>sn.ept.testjpa.entity.Language</class>
     <class>sn.ept.testjpa.entity.Category</class>
     <class>sn.ept.testjpa.entity.FilmText</class>
+    <class>sn.ept.testjpa.entity.Country</class>
+    <class>sn.ept.testjpa.entity.City</class>
+    <class>sn.ept.testjpa.entity.Address</class>
+    <class>sn.ept.testjpa.entity.Store</class>
+    <class>sn.ept.testjpa.entity.Staff</class>
+    <class>sn.ept.testjpa.entity.Customer</class>
+    <class>sn.ept.testjpa.entity.Inventory</class>
+    <class>sn.ept.testjpa.entity.Rental</class>
+    <class>sn.ept.testjpa.entity.Payment</class>
     <properties>
+      <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
       <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/stock?serverTimezone=UTC"/>
       <property name="jakarta.persistence.jdbc.user" value="root"/>
       <property name="jakarta.persistence.jdbc.password" value="VOTRE_MOT_DE_PASSE"/>
